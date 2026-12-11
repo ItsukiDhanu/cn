@@ -14,9 +14,7 @@ public class UDPServer {
 
             byte[] data = msg.getBytes();
 
-            DatagramPacket packet =
-                new DatagramPacket(data, data.length, ip, 9877);
-
+            DatagramPacket packet = new DatagramPacket(data, data.length, ip, 9877);
             server.send(packet);
         }
     }

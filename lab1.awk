@@ -12,4 +12,4 @@ BEGIN {
 END {
     printf("Packets dropped = %d \n",dcount);
     printf("Packets received = %d \n",rcount);
-}
+}https://github.com/ItsukiDhanu/cn
